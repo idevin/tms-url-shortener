@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/readme-header.jpg" alt="tms-url-shortener header" width="100%"></p>
+
 # U.short
 
 Shorten urls with Python django framework
